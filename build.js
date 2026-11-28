@@ -29,7 +29,7 @@ const SITE = {
 };
 
 // Edit this list to add a project. Link the live site only.
-// Teeter is the one public repository.
+// Teeter and Flashdeck also link to their public repositories.
 const PROJECTS = [
   {
     id: "teeter",
@@ -76,6 +76,16 @@ const PROJECTS = [
     frame: "landscape",
     alt: "The Ape Odds mark on a dark blue field, with the line: Same bet. Better price.",
     description: "A board that finds price gaps between the same bet on prediction markets such as Kalshi and Polymarket, and shows which price is cheaper. It is paper only and does not place orders.",
+  },
+  {
+    id: "flashdeck",
+    name: "Flashdeck",
+    href: "https://flashdeck-one.vercel.app",
+    source: "https://github.com/nfc-eng/flashdeck",
+    image: "flashdeck.png",
+    frame: "portrait",
+    alt: "A Flashdeck study screen for the JavaScript gotchas deck, with a card asking what console.log(1 + '2') prints.",
+    description: "An open-source, mobile-first flashcard app you can self-host, with decks that are easy to make and share.",
   },
 ];
 
