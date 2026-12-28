@@ -87,6 +87,15 @@ const PROJECTS = [
     alt: "A Flashdeck study screen for the JavaScript gotchas deck, with a card asking what console.log(1 + '2') prints.",
     description: "An open-source, mobile-first flashcard app you can self-host, with decks that are easy to make and share.",
   },
+  {
+    id: "skyline",
+    name: "Skyline — Manhattan Wingsuit",
+    href: "https://wingsuit-flyer.vercel.app",
+    image: "skyline.png",
+    frame: "landscape",
+    alt: "A wingsuit flight down a Manhattan avenue at golden hour, with the speed, altitude, and cash HUD at the top.",
+    description: "A 3D wingsuit flight over golden-hour Manhattan, played in the browser. You carve past landmarks, rivers, bridges, and Central Park, with contracts to finish and a Hangar for upgrades.",
+  },
 ];
 
 function origin() {
